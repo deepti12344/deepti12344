@@ -56,14 +56,6 @@ timeline
 ### `> telemetry.stream()`
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=deepti12344&show_icons=true&hide_border=true&bg_color=07070f&title_color=c4b5fd&icon_color=67e8f9&text_color=e5e7eb&include_all_commits=true"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=deepti12344&bg_color=07070f&color=c4b5fd&line=7c3aed&point=67e8f9&area=true&area_color=7c3aed&hide_border=true&title_color=e5e7eb&custom_title=Commit%20Activity"/>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deepti12344/deepti12344/output/snake-dark.svg"/>
     <img src="https://raw.githubusercontent.com/deepti12344/deepti12344/output/snake.svg" alt="contribution snake"/>
