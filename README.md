@@ -53,15 +53,6 @@ timeline
     2027       : Next role — booting up
 ```
 
-### `> telemetry.stream()`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deepti12344/deepti12344/output/snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/deepti12344/deepti12344/output/snake.svg" alt="contribution snake"/>
-  </picture>
-</p>
-
 <details>
 <summary><b><code>&gt; contact.open()</code></b></summary>
 <br/>
