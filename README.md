@@ -50,7 +50,6 @@ timeline
     title Deepti's roadmap
     Foundation : Computer Science Engineering degree
     Build      : Ship projects publicly on GitHub
-    2027       : Next role — booting up
 ```
 
 <details>
