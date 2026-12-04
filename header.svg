@@ -45,7 +45,7 @@
 
   <g class="mono" font-size="15">
     <text x="40" y="80" class="l l1" fill="#8b8bb0">$ <tspan fill="#e5e7eb">whoami</tspan></text>
-    <text x="40" y="132" class="l l2 sans" font-size="40" font-weight="800" fill="url(#txt)">Deepti Chaya</text>
+    <text x="40" y="132" class="l l2 sans" font-size="40" font-weight="800" fill="url(#txt)">Deepti Chayapathi</text>
     <text x="40" y="168" class="l l3" fill="#a5b4fc">Computer Science Engineer</text>
     <text x="40" y="212" class="l l4" fill="#8b8bb0">$ <tspan fill="#e5e7eb">status</tspan> <tspan fill="#4ade80">● open to opportunities</tspan><tspan class="blink" fill="#e5e7eb"> ▍</tspan></text>
   </g>

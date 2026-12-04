@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" alt="Deepti Chaya — Computer Science Engineer" width="100%"/>
+  <img src="./header.svg" alt="Deepti Chayapathi — Computer Science Engineer" width="100%"/>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 ### `> system.boot()`
 
 ```yaml
-user:        Deepti Chaya
+user:        Deepti Chayapathi
 role:        Computer Science Engineer
 core:        [problem-solving, communication, systems thinking]
 strengths:   explaining tech clearly · working with people · learning fast
