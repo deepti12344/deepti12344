@@ -24,7 +24,7 @@ role:        Computer Science Engineer
 core:        [problem-solving, communication, systems thinking]
 strengths:   explaining tech clearly · working with people · learning fast
 runtime:     curious mode — always on
-status:      🟢 online · open to new opportunities
+status:      online · open to new opportunities
 ```
 
 ### `> skills.load()`
@@ -35,13 +35,13 @@ status:      🟢 online · open to new opportunities
 
 ### `> projects.list()`
 
-| | Module | Status |
-|:-:|---|:-:|
-| 🧠 | **AI / data project** — in the lab | ![](https://img.shields.io/badge/-compiling-facc15?style=flat-square&labelColor=0b0b18) |
-| 🌐 | **Web project** — in the lab | ![](https://img.shields.io/badge/-queued-8b8bb0?style=flat-square&labelColor=0b0b18) |
-| 🎮 | **Fun build** — in the lab | ![](https://img.shields.io/badge/-queued-8b8bb0?style=flat-square&labelColor=0b0b18) |
+| Module | Status |
+|---|:-:|
+| **AI / data project** — in the lab | ![](https://img.shields.io/badge/-compiling-facc15?style=flat-square&labelColor=0b0b18) |
+| **Web project** — in the lab | ![](https://img.shields.io/badge/-queued-8b8bb0?style=flat-square&labelColor=0b0b18) |
+| **Fun build** — in the lab | ![](https://img.shields.io/badge/-queued-8b8bb0?style=flat-square&labelColor=0b0b18) |
 
-<sub>⚙️ New repositories deploying soon — star this profile to watch them land.</sub>
+<sub>New repositories deploying soon — star this profile to watch them land.</sub>
 
 ### `> journey.render()`
 
@@ -63,11 +63,11 @@ timeline
 </p>
 
 <details>
-<summary><b>💬 <code>&gt; contact.open()</code></b></summary>
+<summary><b><code>&gt; contact.open()</code></b></summary>
 <br/>
 
 Happy to talk tech, ideas, or opportunities — reach out through GitHub.
 
 </details>
 
-<p align="center"><sub>⚡ profile.v2027 · auto-updating daily</sub></p>
+<p align="center"><sub>profile.v2027 · auto-updating daily</sub></p>
