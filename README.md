@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/deepti12344">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=640&lines=Computer+Science+Engineer;I+turn+ideas+into+working+systems;Fast+learner+%E2%80%A2+Clear+communicator;Shipping+new+projects+%E2%80%94+watch+this+space+%F0%9F%9A%80" alt="typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=640&lines=Computer+Science+Engineer;I+turn+ideas+into+working+systems;Fast+learner+%E2%80%A2+Clear+communicator" alt="typing intro"/>
   </a>
 </p>
 
