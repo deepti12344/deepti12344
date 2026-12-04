@@ -35,21 +35,53 @@ status:      online · open to new opportunities
 
 ### `> projects.list()`
 
-| Module | Status |
-|---|:-:|
-| **AI / data project** — in the lab | ![](https://img.shields.io/badge/-compiling-facc15?style=flat-square&labelColor=0b0b18) |
-| **Web project** — in the lab | ![](https://img.shields.io/badge/-queued-8b8bb0?style=flat-square&labelColor=0b0b18) |
-| **Fun build** — in the lab | ![](https://img.shields.io/badge/-queued-8b8bb0?style=flat-square&labelColor=0b0b18) |
-
-<sub>New repositories deploying soon — star this profile to watch them land.</sub>
+| Year | Project | Stack | Status |
+|:-:|---|---|:-:|
+| 2019 | **Student Record System** | C | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2020 | **CPU Architecture Simulator** | C++ | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2021 | **Mini Compiler** | C | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2021 | **Library Management System** | Java | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2021 | **Student Portal** | HTML, PHP, JS, XML, Python | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2022 | **Inventory DBMS** | Python, SQL | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2022 | **Network Chat System** | Python, TCP sockets | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2023 | **Student Performance Predictor** | Python, ML | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2023 | **CI/CD Pipeline** | GitHub Actions, Docker | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2023 | **Task Tracker (SE project)** | SRS, UML, Python | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2023 | **Smart Door Lock** | IoT, Arduino C++ | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2023 | **Chaya Technologies Website** | HTML, CSS, JS | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2024 | **AWS EC2 Deployment** | AWS, Linux, Python | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2024 | **Quasar Classification** | Python, ML | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2025 | **TCP/IP Research** | Research paper, Python | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
+| 2025 | **AI Content Studio** | AI tools | ![](https://img.shields.io/badge/-deploying-facc15?style=flat-square&labelColor=0b0b18) |
 
 ### `> journey.render()`
 
 ```mermaid
 timeline
-    title Deepti's roadmap
-    Foundation : Computer Science Engineering degree
-    Build      : Ship projects publicly on GitHub
+    title Deepti's journey
+    2012 : First steps online - Gmail, Yahoo, YouTube
+    2019 : C programming project
+    2020 : C++ project - computer architecture design
+    2021 : Compiler design project
+         : Java project
+         : Frontend (HTML, PHP, JS, XML) and backend (Python) project
+    2022 : DBMS connectivity project
+         : System networking project
+    2023 : Machine learning project
+         : CI/CD pipelines
+         : Software engineering project
+         : IoT smart door lock
+         : Blockchain certification
+         : Cloud computing fundamentals
+         : Web developer intern - Chaya Technologies
+    2024 : AWS - EC2 to cloud deployment (academic project)
+         : Quasars vs non-quasars ML classifier (academic project)
+         : Agile methodologies
+         : Cyber security fundamentals
+    2025 : TCP/IP research paper
+         : How IT companies run - mission, vision, strategy
+         : AI tools in real projects - content, video, image, voice
+    2026 : Software Engineer - AVS LLC
 ```
 
 <details>
