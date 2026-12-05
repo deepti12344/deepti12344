@@ -57,33 +57,44 @@ status:      online · open to new opportunities
 
 ### `> journey.render()`
 
-```mermaid
-timeline
-    title Deepti's journey
-    2012 : First steps online - Gmail, Yahoo, YouTube
-    2019 : C programming project
-    2020 : C++ project - computer architecture design
-    2021 : Compiler design project
-         : Java project
-         : Frontend (HTML, PHP, JS, XML) and backend (Python) project
-    2022 : DBMS connectivity project
-         : System networking project
-    2023 : Machine learning project
-         : CI/CD pipelines
-         : Software engineering project
-         : IoT smart door lock
-         : Blockchain certification
-         : Cloud computing fundamentals
-         : Web developer intern - Chaya Technologies
-    2024 : AWS - EC2 to cloud deployment (academic project)
-         : Quasars vs non-quasars ML classifier (academic project)
-         : Agile methodologies
-         : Cyber security fundamentals
-    2025 : TCP/IP research paper
-         : How IT companies run - mission, vision, strategy
-         : AI tools in real projects - content, video, image, voice
-    2026 : Software Engineer - AVS LLC
-```
+<table>
+  <tr>
+    <td align="center" width="90"><h3>2012</h3></td>
+    <td>Started online: learned to use Gmail, Yahoo and YouTube</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2019</h3></td>
+    <td>C programming project</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2020</h3></td>
+    <td>C++ project: designing a computer architecture</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2021</h3></td>
+    <td>Compiler design project<br>Java project<br>Learned frontend (HTML, PHP, JavaScript, XML) and backend (Python), built a project with them</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2022</h3></td>
+    <td>DBMS connectivity project<br>System networking project</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2023</h3></td>
+    <td>Machine learning project<br>CI/CD pipelines<br>Software engineering project<br>IoT system project: smart door lock<br>Blockchain certification<br>Cloud computing fundamentals<br><b>Web developer intern at Chaya Technologies</b>: built a company webpage</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2024</h3></td>
+    <td>AWS proficiency: EC2 launch to cloud deployment (academic project)<br>Quasars vs non-quasars classification with machine learning (academic project)<br>Agile methodologies<br>Cyber security fundamentals</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2025</h3></td>
+    <td>TCP/IP research paper<br>Learned how IT companies run: mission, vision and business strategy<br>Used AI tools in real projects: content, video, images, storytelling, voice and reading tools</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2026</h3></td>
+    <td><b>Software Engineer at AVS LLC</b></td>
+  </tr>
+</table>
 
 <details>
 <summary><b><code>&gt; contact.open()</code></b></summary>
