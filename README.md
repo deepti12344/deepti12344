@@ -60,39 +60,89 @@ status:      online · open to new opportunities
 <table>
   <tr>
     <td align="center" width="90"><h3>2012</h3></td>
-    <td>Started online: learned to use Gmail, Yahoo and YouTube</td>
+    <td>
+      <ul>
+        <li>Started online: learned to use Gmail, Yahoo and YouTube</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center" width="90"><h3>2019</h3></td>
-    <td>C programming project</td>
+    <td>
+      <ul>
+        <li>C programming project</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center" width="90"><h3>2020</h3></td>
-    <td>C++ project: designing a computer architecture</td>
+    <td>
+      <ul>
+        <li>C++ project: designing a computer architecture</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center" width="90"><h3>2021</h3></td>
-    <td>Compiler design project<br>Java project<br>Learned frontend (HTML, PHP, JavaScript, XML) and backend (Python), built a project with them</td>
+    <td>
+      <ul>
+        <li>Compiler design project</li>
+        <li>Java project</li>
+        <li>Learned frontend (HTML, PHP, JavaScript, XML) and backend (Python), built a project with them</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center" width="90"><h3>2022</h3></td>
-    <td>DBMS connectivity project<br>System networking project</td>
+    <td>
+      <ul>
+        <li>DBMS connectivity project</li>
+        <li>System networking project</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center" width="90"><h3>2023</h3></td>
-    <td>Machine learning project<br>CI/CD pipelines<br>Software engineering project<br>IoT system project: smart door lock<br>Blockchain certification<br>Cloud computing fundamentals<br><b>Web developer intern at Chaya Technologies</b>: built a company webpage</td>
+    <td>
+      <ul>
+        <li>Machine learning project</li>
+        <li>CI/CD pipelines</li>
+        <li>Software engineering project</li>
+        <li>IoT system project: smart door lock</li>
+        <li>Blockchain certification</li>
+        <li>Cloud computing fundamentals</li>
+        <li><b>Web developer intern at Chaya Technologies</b>: built a company webpage</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center" width="90"><h3>2024</h3></td>
-    <td>AWS proficiency: EC2 launch to cloud deployment (academic project)<br>Quasars vs non-quasars classification with machine learning (academic project)<br>Agile methodologies<br>Cyber security fundamentals</td>
+    <td>
+      <ul>
+        <li>AWS proficiency: EC2 launch to cloud deployment (academic project)</li>
+        <li>Quasars vs non-quasars classification with machine learning (academic project)</li>
+        <li>Agile methodologies</li>
+        <li>Cyber security fundamentals</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center" width="90"><h3>2025</h3></td>
-    <td>TCP/IP research paper<br>Learned how IT companies run: mission, vision and business strategy<br>Used AI tools in real projects: content, video, images, storytelling, voice and reading tools</td>
+    <td>
+      <ul>
+        <li>TCP/IP research paper</li>
+        <li>Learned how IT companies run: mission, vision and business strategy</li>
+        <li>Used AI tools in real projects: content, video, images, storytelling, voice and reading tools</li>
+      </ul>
+    </td>
   </tr>
   <tr>
     <td align="center" width="90"><h3>2026</h3></td>
-    <td><b>Software Engineer at AVS LLC</b></td>
+    <td>
+      <ul>
+        <li><b>Software Engineer at AVS LLC</b></li>
+      </ul>
+    </td>
   </tr>
 </table>
 
