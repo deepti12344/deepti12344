@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/deepti-chayapathi-404882159"><img src="https://img.shields.io/badge/status-open_to_opportunities-4ade80?style=for-the-badge&labelColor=0b0b18" alt="Open to opportunities - message me on LinkedIn"/></a>
+  <a href="https://deepti12344.github.io/"><img src="https://img.shields.io/badge/Portfolio-visit-a78bfa?style=for-the-badge&labelColor=0b0b18" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/deepti-chayapathi-404882159"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0b18" alt="LinkedIn"/></a>
   <img src="https://komarev.com/ghpvc/?username=deepti12344&style=for-the-badge&color=06b6d4&label=PROFILE+VIEWS"/>
 </p>
