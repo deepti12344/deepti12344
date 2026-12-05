@@ -10,7 +10,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-open_to_opportunities-4ade80?style=for-the-badge&labelColor=0b0b18"/>
-  <img src="https://img.shields.io/badge/build-2027_ready-7c3aed?style=for-the-badge&labelColor=0b0b18"/>
   <img src="https://komarev.com/ghpvc/?username=deepti12344&style=for-the-badge&color=06b6d4&label=PROFILE+VIEWS"/>
 </p>
 
