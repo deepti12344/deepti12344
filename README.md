@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-open_to_opportunities-4ade80?style=for-the-badge&labelColor=0b0b18"/>
+  <a href="https://www.linkedin.com/in/deepti-chayapathi-404882159"><img src="https://img.shields.io/badge/status-open_to_opportunities-4ade80?style=for-the-badge&labelColor=0b0b18" alt="Open to opportunities - message me on LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/deepti-chayapathi-404882159"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0b18" alt="LinkedIn"/></a>
   <img src="https://komarev.com/ghpvc/?username=deepti12344&style=for-the-badge&color=06b6d4&label=PROFILE+VIEWS"/>
 </p>
 
@@ -87,7 +88,7 @@ timeline
 <summary><b><code>&gt; contact.open()</code></b></summary>
 <br/>
 
-Happy to talk tech, ideas, or opportunities — reach out through GitHub.
+Happy to talk tech, ideas, or opportunities — [message me on LinkedIn](https://www.linkedin.com/in/deepti-chayapathi-404882159).
 
 </details>
 
