@@ -131,7 +131,7 @@ status:      online · open to new opportunities
   </tr>
   <tr>
     <td align="center" width="90"><h3>2023</h3></td>
-    <td>Machine learning project<br>CI/CD pipelines<br>Software engineering project<br>IoT system project: smart door lock<br>Blockchain certification<br>Cloud computing fundamentals<br><b>Web developer intern at Chaya Technologies</b>: built a company webpage</td>
+    <td>Machine learning project<br>CI/CD pipelines<br>Software engineering project<br>IoT system project: smart door lock<br>Blockchain certification<br>Cloud computing fundamentals<br><b>Software Engineer Intern at Chaya Technologies</b>: built a company webpage</td>
   </tr>
   <tr>
     <td align="center" width="90"><h3>2024</h3></td>
