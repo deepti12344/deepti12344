@@ -20,7 +20,8 @@
 
 ```yaml
 user:        Deepti Chayapathi
-role:        Computer Science Engineer
+role:        Software Engineer
+education:   Master's in Computer Science (highest qualification)
 core:        [problem-solving, communication, systems thinking]
 strengths:   explaining tech clearly · working with people · learning fast
 runtime:     curious mode — always on
