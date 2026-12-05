@@ -36,41 +36,13 @@ status:      online · open to new opportunities
 
 ### `> projects.list()`
 
-| Year | Project | Stack | Status |
-|:-:|---|---|:-:|
-| 2019 | [**Student Record System**](https://github.com/deepti12344/student-record-system-c) | C | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2020 | [**CPU Architecture Simulator**](https://github.com/deepti12344/cpu-architecture-simulator) | C++ | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2021 | [**Mini Compiler**](https://github.com/deepti12344/mini-compiler) | C | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2021 | [**Library Management System**](https://github.com/deepti12344/library-management-java) | Java | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2021 | [**Student Portal**](https://github.com/deepti12344/student-portal-web) | HTML, PHP, JS, XML, Python | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2022 | [**Inventory DBMS**](https://github.com/deepti12344/inventory-dbms) | Python, SQL | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2022 | [**Network Chat System**](https://github.com/deepti12344/network-chat-system) | Python, TCP sockets | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2023 | [**Student Performance Predictor**](https://github.com/deepti12344/student-performance-ml) | Python, ML | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2023 | [**CI/CD Pipeline**](https://github.com/deepti12344/cicd-pipeline) | GitHub Actions, Docker | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2023 | [**Task Tracker (SE project)**](https://github.com/deepti12344/task-tracker-se) | SRS, UML, Python | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2023 | [**Smart Door Lock**](https://github.com/deepti12344/smart-door-lock-iot) | IoT, ESP32, C++ | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2023 | [**Internship Web Project**](https://github.com/deepti12344/internship-web-project) | HTML, CSS, JS | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2024 | [**AWS EC2 Deployment**](https://github.com/deepti12344/aws-ec2-deployment) | AWS, Linux, Python | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2024 | [**Quasar Classification**](https://github.com/deepti12344/quasar-classification-ml) | Python, ML | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2025 | [**TCP/IP Research**](https://github.com/deepti12344/tcp-ip-research) | Research paper, Python | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-| 2025 | [**AI Content Studio**](https://github.com/deepti12344/ai-content-studio) | AI tools | ![](https://img.shields.io/badge/-live-4ade80?style=flat-square&labelColor=0b0b18) |
-
-### `> journey.render()`
-
 <table>
-  <tr>
-    <td align="center" width="90"><h3>2012</h3></td>
-    <td>
-      <ul>
-        <li>Started online: learned to use Gmail, Yahoo and YouTube</li>
-      </ul>
-    </td>
-  </tr>
+  <tr><th>Year</th><th>Projects</th></tr>
   <tr>
     <td align="center" width="90"><h3>2019</h3></td>
     <td>
       <ul>
-        <li>C programming project</li>
+        <li><a href="https://github.com/deepti12344/student-record-system-c"><b>Student Record System</b></a> &middot; <sub>C</sub></li>
       </ul>
     </td>
   </tr>
@@ -78,7 +50,7 @@ status:      online · open to new opportunities
     <td align="center" width="90"><h3>2020</h3></td>
     <td>
       <ul>
-        <li>C++ project: designing a computer architecture</li>
+        <li><a href="https://github.com/deepti12344/cpu-architecture-simulator"><b>CPU Architecture Simulator</b></a> &middot; <sub>C++</sub></li>
       </ul>
     </td>
   </tr>
@@ -86,9 +58,9 @@ status:      online · open to new opportunities
     <td align="center" width="90"><h3>2021</h3></td>
     <td>
       <ul>
-        <li>Compiler design project</li>
-        <li>Java project</li>
-        <li>Learned frontend (HTML, PHP, JavaScript, XML) and backend (Python), built a project with them</li>
+        <li><a href="https://github.com/deepti12344/mini-compiler"><b>Mini Compiler</b></a> &middot; <sub>C</sub></li>
+        <li><a href="https://github.com/deepti12344/library-management-java"><b>Library Management System</b></a> &middot; <sub>Java</sub></li>
+        <li><a href="https://github.com/deepti12344/student-portal-web"><b>Student Portal</b></a> &middot; <sub>HTML, PHP, JS, XML, Python</sub></li>
       </ul>
     </td>
   </tr>
@@ -96,8 +68,8 @@ status:      online · open to new opportunities
     <td align="center" width="90"><h3>2022</h3></td>
     <td>
       <ul>
-        <li>DBMS connectivity project</li>
-        <li>System networking project</li>
+        <li><a href="https://github.com/deepti12344/inventory-dbms"><b>Inventory DBMS</b></a> &middot; <sub>Python, SQL</sub></li>
+        <li><a href="https://github.com/deepti12344/network-chat-system"><b>Network Chat System</b></a> &middot; <sub>Python, TCP sockets</sub></li>
       </ul>
     </td>
   </tr>
@@ -105,13 +77,11 @@ status:      online · open to new opportunities
     <td align="center" width="90"><h3>2023</h3></td>
     <td>
       <ul>
-        <li>Machine learning project</li>
-        <li>CI/CD pipelines</li>
-        <li>Software engineering project</li>
-        <li>IoT system project: smart door lock</li>
-        <li>Blockchain certification</li>
-        <li>Cloud computing fundamentals</li>
-        <li><b>Web developer intern at Chaya Technologies</b>: built a company webpage</li>
+        <li><a href="https://github.com/deepti12344/student-performance-ml"><b>Student Performance Predictor</b></a> &middot; <sub>Python, ML</sub></li>
+        <li><a href="https://github.com/deepti12344/cicd-pipeline"><b>CI/CD Pipeline</b></a> &middot; <sub>GitHub Actions, Docker</sub></li>
+        <li><a href="https://github.com/deepti12344/task-tracker-se"><b>Task Tracker (SE project)</b></a> &middot; <sub>SRS, UML, Python</sub></li>
+        <li><a href="https://github.com/deepti12344/smart-door-lock-iot"><b>Smart Door Lock</b></a> &middot; <sub>IoT, ESP32, C++</sub></li>
+        <li><a href="https://github.com/deepti12344/internship-web-project"><b>Internship Web Project</b></a> &middot; <sub>HTML, CSS, JS</sub></li>
       </ul>
     </td>
   </tr>
@@ -119,10 +89,8 @@ status:      online · open to new opportunities
     <td align="center" width="90"><h3>2024</h3></td>
     <td>
       <ul>
-        <li>AWS proficiency: EC2 launch to cloud deployment (academic project)</li>
-        <li>Quasars vs non-quasars classification with machine learning (academic project)</li>
-        <li>Agile methodologies</li>
-        <li>Cyber security fundamentals</li>
+        <li><a href="https://github.com/deepti12344/aws-ec2-deployment"><b>AWS EC2 Deployment</b></a> &middot; <sub>AWS, Linux, Python</sub></li>
+        <li><a href="https://github.com/deepti12344/quasar-classification-ml"><b>Quasar Classification</b></a> &middot; <sub>Python, ML</sub></li>
       </ul>
     </td>
   </tr>
@@ -130,19 +98,51 @@ status:      online · open to new opportunities
     <td align="center" width="90"><h3>2025</h3></td>
     <td>
       <ul>
-        <li>TCP/IP research paper</li>
-        <li>Learned how IT companies run: mission, vision and business strategy</li>
-        <li>Used AI tools in real projects: content, video, images, storytelling, voice and reading tools</li>
+        <li><a href="https://github.com/deepti12344/tcp-ip-research"><b>TCP/IP Research</b></a> &middot; <sub>Research paper, Python</sub></li>
+        <li><a href="https://github.com/deepti12344/ai-content-studio"><b>AI Content Studio</b></a> &middot; <sub>AI tools</sub></li>
       </ul>
     </td>
   </tr>
+</table>
+
+### `> journey.render()`
+
+<table>
+  <tr>
+    <td align="center" width="90"><h3>2012</h3></td>
+    <td>Started online: learned to use Gmail, Yahoo and YouTube</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2019</h3></td>
+    <td>C programming project</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2020</h3></td>
+    <td>C++ project: designing a computer architecture</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2021</h3></td>
+    <td>Compiler design project<br>Java project<br>Learned frontend (HTML, PHP, JavaScript, XML) and backend (Python), built a project with them</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2022</h3></td>
+    <td>DBMS connectivity project<br>System networking project</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2023</h3></td>
+    <td>Machine learning project<br>CI/CD pipelines<br>Software engineering project<br>IoT system project: smart door lock<br>Blockchain certification<br>Cloud computing fundamentals<br><b>Web developer intern at Chaya Technologies</b>: built a company webpage</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2024</h3></td>
+    <td>AWS proficiency: EC2 launch to cloud deployment (academic project)<br>Quasars vs non-quasars classification with machine learning (academic project)<br>Agile methodologies<br>Cyber security fundamentals</td>
+  </tr>
+  <tr>
+    <td align="center" width="90"><h3>2025</h3></td>
+    <td>TCP/IP research paper<br>Learned how IT companies run: mission, vision and business strategy<br>Used AI tools in real projects: content, video, images, storytelling, voice and reading tools</td>
+  </tr>
   <tr>
     <td align="center" width="90"><h3>2026</h3></td>
-    <td>
-      <ul>
-        <li><b>Software Engineer at AVS LLC</b></li>
-      </ul>
-    </td>
+    <td><b>Software Engineer at AVS LLC</b></td>
   </tr>
 </table>
 
